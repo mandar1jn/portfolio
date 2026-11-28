@@ -1,0 +1,24 @@
+---
+import { type CollectionEntry, getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+	const writeups: CollectionEntry<"writeups">[] =
+		await getCollection("writeups");
+
+	const params = writeups.map((writeup) => {
+		const slug = writeup.id;
+		return { params: { writeup: slug }, props: { writeup } };
+	});
+
+	return params;
+}
+
+interface Props {
+	writeup: CollectionEntry<"writeups">;
+}
+
+const { writeup } = Astro.props as Props;
+const { Content } = await render(writeup);
+---
+
+<Content />

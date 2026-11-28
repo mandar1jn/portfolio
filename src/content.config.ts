@@ -25,7 +25,15 @@ const projects = defineCollection({
 	})
 })
 
+const writeups = defineCollection({
+	loader: glob({ pattern: '**/[^_]*.md', base: "./src/content/writeups" }),
+	schema: ({ image }) => z.object({
+		title: z.string(),
+	})
+})
+
 export const collections = {
 	blog: blog,
-	projects: projects
+	projects: projects,
+	writeups: writeups
 }
