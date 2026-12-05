@@ -1,7 +1,11 @@
 ---
-title: Vogel
+title: The Real Spies
 ---
-TODO beschrijving
+```
+I SWEAR BIRDS ARE NOT REAL! JUST LOOK DOCTOR!
+
+Model credit: RafalCzyzewski on Thingiverse
+```
 
 For this challenge, the only file we are provided with is `vogel.obj`. This is a model of a bird as we all know they are, as opposed to what we can see. Government drones with a camera in their chest.
 
