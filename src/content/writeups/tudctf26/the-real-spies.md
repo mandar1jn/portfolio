@@ -1,11 +1,10 @@
 ---
 title: The Real Spies
+description: I SWEAR BIRDS ARE NOT REAL! JUST LOOK DOCTOR!
 ---
-```
 I SWEAR BIRDS ARE NOT REAL! JUST LOOK DOCTOR!
 
-Model credit: RafalCzyzewski on Thingiverse
-```
+Model credit: [RafalCzyzewski on Thingiverse](https://www.thingiverse.com/thing:7131942/files)
 
 For this challenge, the only file we are provided with is `vogel.obj`. This is a model of a bird as we all know they are, as opposed to what we can see. Government drones with a camera in their chest.
 

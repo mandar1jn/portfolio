@@ -29,6 +29,7 @@ const writeups = defineCollection({
 	loader: glob({ pattern: '**/[^_]*.md', base: "./src/content/writeups" }),
 	schema: ({ image }) => z.object({
 		title: z.string(),
+		description: z.string()
 	})
 })
 
