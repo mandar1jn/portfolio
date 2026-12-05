@@ -1,7 +1,6 @@
 ---
 import { type CollectionEntry, getCollection, render } from "astro:content";
 import ArticleLayout from "@layouts/ArticleLayout.astro";
-import tempbird from "@assets/images/writeups/tudctf26/vogel/vogel.png"
 
 export async function getStaticPaths() {
 	const writeups: CollectionEntry<"writeups">[] =
@@ -13,7 +12,7 @@ export async function getStaticPaths() {
 	});
 
 	return params;
-}
+}	
 
 interface Props {
 	writeup: CollectionEntry<"writeups">;
@@ -26,8 +25,8 @@ const { Content } = await render(writeup);
 <ArticleLayout
 	title={writeup.data.title}
 	description={writeup.data.description}
-	imgSrc={tempbird}
-	imgAlt={"TODO: HOOK THIS UP"}
+	imgSrc={writeup.data.imgSrc}
+	imgAlt={writeup.data.imgAlt}
 	slug={writeup.id}
 >
 	<Content slot="article" />

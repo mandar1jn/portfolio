@@ -1,6 +1,8 @@
 ---
 title: The Real Spies
 description: I SWEAR BIRDS ARE NOT REAL! JUST LOOK DOCTOR!
+imgSrc: "@assets/images/writeups/tudctf26/tudctf.png"
+imgAlt: Favicon of the TU Delft CTF 2026 website
 ---
 I SWEAR BIRDS ARE NOT REAL! JUST LOOK DOCTOR!
 
@@ -8,7 +10,7 @@ Model credit: [RafalCzyzewski on Thingiverse](https://www.thingiverse.com/thing:
 
 For this challenge, the only file we are provided with is `vogel.obj`. This is a model of a bird as we all know they are, as opposed to what we can see. Government drones with a camera in their chest.
 
-![A bird with a camera in it's chest](@assets/images/writeups/tudctf26/vogel/vogel.png)
+x   
 
 Visually inspecting this model, nothing of use can be found. However, `.obj` files are in essence just text files. Opening this file in a text editor, we get the following:
 ```
