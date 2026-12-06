@@ -4,7 +4,7 @@ description: Based on a part of the firmware source code we found, we believe th
 imgSrc: "@assets/images/writeups/tudctf26/tudctf.png"
 imgAlt: Favicon of the TU Delft CTF 2026 website
 ---
-Based on a part of the firmware source code we found, we believe this prototype may have a secret recovery mode. Can you access it?
+Based on a part of the firmware source code we found, we believe this prototype may have a secret recovery mode. Can you acces it?
 
 For this challenge, we were provided with a single file `firmware_snippet.c` with the following content:
 ```c
