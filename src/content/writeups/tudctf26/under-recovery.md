@@ -163,27 +163,13 @@ Combining all of this, we have a possible attack vector by entering a command th
 
 Entering this command into the terminal indeed resets the device, and running `help` now also lists the command `rec`.
 
-```
-$ rstAAAAAAAAAAAAAAAA<SNIP>
-
-<SNIP>
-
-$ help
-Secure Personal Identification & Entry System - available commands:
-   settings            Change board settings (requires authentication)
-   programs            Upload & run coprocessor programs
-   airstore            Enable prototype wireless secret store
-   scan                Accelerometer biometric scan
-   spy                 Universal Spy Bus
-Commands available during prototyping:
-   rst                 resets the board
-   pwr                 power analysis & acceptance testing
-   spi                 SPI communication debugger
-Recovery mode commands:
-   rec                 Drop to a recovery shell
-```
+![A screenshot of the terminal of the device, with the afformentioned rst command entered. It also shows the result of the help command, which does not list an option for the rec command.](@assets/images/writeups/tudctf26/under-recovery/pre-rst.png)
+![A screenshot of the terminal of the device after out malicious command was executed. The help command now also lists the rec command as an option.](@assets/images/writeups/tudctf26/under-recovery/post-rst.png)
 
 Invoking this command then reveals the flag `TUDCTF{sh0ut0ut_t0_th3_3mb3dd3d_d3v3l0p3rs_k33p1ng_buff3r_0v3rfl0ws_4l1v3}`.
+
+![A screenshot of the terminal of the device showing the recovery mode, including the flag.](@assets/images/writeups/tudctf26/under-recovery/recovery.png)
+
 
 ```
 $ rec
